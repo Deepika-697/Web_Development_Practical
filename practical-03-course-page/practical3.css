@@ -1,1 +1,35 @@
+body {
+  margin: 0;
+  font-family: Verdana, sans-serif;
+  background: #eef4fb;
+  color: #1f2937;
+}
+header {
+  background: #1e3a8a;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+header a { color: #fde68a; }
+header a:hover { color: white; }
 
+main {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+section {
+  width: 30%;
+  margin: 10px 0;
+  padding: 20px;
+  border: 2px solid #1e3a8a;
+  border-radius: 8px;
+  background: white;
+}
+section:hover { background: #fef3c7; }
+
+@media (max-width: 600px) {
+  main { flex-direction: column; }
+  section { width: auto; }
+}
